@@ -413,7 +413,7 @@
   <div class="nav-group">
     <div class="nav-group-title">핵심 안내</div>
     <a class="nav-link" href="#overview">🎮 초보자 빠른 시작 가이드</a>
-    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.9.6)</a>
+    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.9.8)</a>
     <a class="nav-link" href="#charts">🖼️ 최신 확률표 · 조합법 (14종)</a>
   </div>
 
@@ -452,7 +452,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v1.9.6 최신 패치 반영 · 2027-01-02 01:05</div>
+      <div class="version-pill">v1.9.8 최신 패치 반영 · 2027-01-02 03:31</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -492,12 +492,18 @@
   <!-- 0B. LATEST PATCH NOTES -->
   <section class="module-sec" id="patchnotes">
     <div class="sec-header">
-      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.9.6)</h3>
+      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.9.8)</h3>
       <span class="sec-sub">최근 서버에 적용된 모든 밸런스 개편 · 신규 기능 · 버그 수정 사항입니다</span>
     </div>
     <div class="card searchable" style="margin-bottom:14px; border-color:rgba(124,92,255,0.45); background:linear-gradient(135deg, rgba(124,92,255,0.10), rgba(56,189,248,0.06));">
-      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.9.6 · 리소스팩 v1.1.13)</h4>
+      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.9.8 · 리소스팩 v1.1.13)</h4>
       <ul>
+        <li><strong>[v1.9.8] 전체 코드베이스 버그 33건 전수 수정 및 초안정화 대패치</strong>:
+          <strong>① 복사·소실·악용 차단</strong>: 유리/벽돌 자동제련+텔레키네시스 무한 복사 차단 · 강화소 은행 결제 실패 무료 강화 및 파괴확률 0% 구간(+1~+6강/막대기) 파괴 방지 주문서 오소모 수정 · 꾸러미(Bundle)/우체통을 통한 OP 무기 우회 차단 · 코인 거래소 반올림 차익 악용 차단 및 차트 지도 공용화 · 광물/벌목/OP 조합 커스텀 아이템 오소모 차단 · 양조기 연료/모닥불 조리 차단 및 동물 탑승/상호작용 오차단 해결 · 장난감/암시장 부분 차감 환불 보강.
+          <strong>② 전투·보스·던전 정상화</strong>: <code>/결투</code> 인페르노 4세트 상호 반사 무한재귀 크래시 및 반사/광역 무기패시브 오발동 차단 · <strong>신규 5대 방어구 4세트 효과</strong>(그림자 15% 회피 · 폭풍 낙뢰 반격 · 맹독 독 반격 · 서리 광역 빙결 · 영원 낙하 면역) 전면 적용 · 커스텀 활/쇠뇌 방관 2중 적용 수정 · 저속 낙하 부츠 0.1초 즉시 반응 · 에픽/전설/신화 필드 보스 2타 고정피해 정상화 · 던전/균열 피글린 브루트 좀비화 방지 및 미니던전 낮 화염 차단 · 해적단 선장 처치 시 잔여 선원 정리 · 출혈 메모리 누수 수정.
+          <strong>③ 경제·UI 안정성</strong>: 에메랄드 소켓 인벤토리 교체 시 최대 체력 즉시 동기화 · 미니게임 우승자 이탈 오출력 수정 · 무역 후렴과 텔레포트 차단 · 은행/주식 평가액 오버플로우 방어 · 19명 이상 접속 시 TPA/거래 선택 GUI 슬롯 오클릭 방지 · 일괄 벌목 도끼 파괴 정상화 · 낚시 도감 100종 완성 보상 <strong>64💎</strong> 일치화 및 오프라인 낚시 대회 입상자 은행 자동 입금.</li>
+        <li><strong>[v1.9.7] 필드 보스 가상 HP 시스템 적용 (최대 4,000 HP 100% 정상 구현)</strong>:
+          Paper 서버 기본 <code>MAX_HEALTH 1024</code> 상한으로 인해 상위 필드 보스 체력이 1,024로 잘리던 버그를 해결하여, <strong>전설(2,000~2,400 HP) · 신화(3,200~4,000 HP)</strong> 보스가 실제 설정 체력 그대로 동작하도록 가상 HP 엔진을 전면 적용했습니다.</li>
         <li><strong>[v1.9.6] 필드 보스 전리품 100% 직통 지급 패치 &amp; 공개 상세 백과 <code>/메뉴</code> 전 콘텐츠 수록</strong>:
           필드 보스 처치 시 기존 콘솔 명령어 경유 방식에서 <strong><code>WildArmory</code> Java 직접 호출 방식</strong>으로 전면 교체하고, 보스 PDC 태그 기반 사망 감지를 보강하여 <strong>어떤 상황에서도 보스 전리품(강화석·주문서·보스 핵심·신화 무기/방어구·인챈트북)이 100% 누락 없이 지급</strong>되도록 수정했습니다!
           또한 가이드의 공개 상세 백과에 <strong><code>📘 /메뉴 전체 콘텐츠 상세 가이드</code></strong> 탭을 추가하여 서버 메뉴의 모든 시스템을 상세 수록했습니다.</li>
