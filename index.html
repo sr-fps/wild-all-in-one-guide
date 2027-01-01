@@ -371,7 +371,7 @@
   <div class="nav-group">
     <div class="nav-group-title">핵심 안내</div>
     <a class="nav-link" href="#overview">🎮 초보자 빠른 시작 가이드</a>
-    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.8.9)</a>
+    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.9.3)</a>
     <a class="nav-link" href="#charts">🖼️ 최신 확률표 · 조합법 (14종)</a>
   </div>
 
@@ -402,7 +402,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v1.8.9 최신 패치 반영 · 2027-01-01 20:05</div>
+      <div class="version-pill">v1.9.3 최신 패치 반영 · 2027-01-02 00:09</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -442,12 +442,15 @@
   <!-- 0B. LATEST PATCH NOTES -->
   <section class="module-sec" id="patchnotes">
     <div class="sec-header">
-      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.8.9)</h3>
+      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.9.3)</h3>
       <span class="sec-sub">최근 서버에 적용된 모든 밸런스 개편 · 신규 기능 · 버그 수정 사항입니다</span>
     </div>
     <div class="card searchable" style="margin-bottom:14px; border-color:rgba(124,92,255,0.45); background:linear-gradient(135deg, rgba(124,92,255,0.10), rgba(56,189,248,0.06));">
-      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.8.9 · 리소스팩 v1.1.13)</h4>
+      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.9.3 · 리소스팩 v1.1.13)</h4>
       <ul>
+        <li><strong>[v1.9.0 ~ v1.9.3] 주식 종목당 최대 100주 보유 제한 · 던전 사망 갑옷 파괴 버그 수정 · 해적단 증발 수정 · 인벤보호 복사 3중 차단</strong>:
+          야생 증권 거래소(<code>/주식</code>)에서 인당 종목별 최대 보유 한도를 <strong>100주</strong>로 고정했습니다.
+          또한 파티 던전 보스 방어관통 사망 시 일반·네더라이트 갑옷 내구도가 즉시 파괴되던 버그를 <code>DamageType.MAGIC</code> 무내구도 피해로 완벽 수정하고, 유령 해적단 원거리 청크 언로드 증발·햇빛 화염사 버그 수정(청크 강제 유지 + 발광) 및 탑/던전 사망 시 커서·조합칸 복사 3중 차단 가드를 적용했습니다.</li>
         <li><strong>[v1.8.8 ~ v1.8.9] 전역 커스텀 아이템 오조합·오설치 보호 가드 도입 &amp; 주식 서킷브레이커 10,000💎 기준 적용</strong>:
           유물·보석·발굴품·강화석·주문서·도핑·특산물·지오드·호박·대어·OP 재료 등 <strong>서버 내 모든 특수 아이템(29종)</strong>이 일반 작업대 조합·설치·화로 제련·연료·주민 거래·퇴비통·동물 먹이로 실수 소모되지 않도록 전역 보호 가드를 적용했습니다. (집마커 설치 및 OP 전용 조합법은 정상 허용)
           또한 주식 서킷브레이커 발동 기준을 <strong>10,000💎 이상</strong>으로 하향 조정했습니다.</li>
