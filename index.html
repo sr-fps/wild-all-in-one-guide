@@ -452,7 +452,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v1.9.6 최신 패치 반영 · 2027-01-02 00:57</div>
+      <div class="version-pill">v1.9.6 최신 패치 반영 · 2027-01-02 01:05</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -1566,78 +1566,100 @@
       </div>
     </div>
 
-    <!-- TAB 3: FULL /메뉴 CONTENT GUIDE -->
+    <!-- TAB 3: FULL /메뉴 CONTENT GUIDE (ULTRA-DETAILED) -->
     <div class="encyc-panel" id="encyc-allmenu">
-      <h4 class="sub-heading">🏠 A. 이동 · 편의 · 하우징 (<code>/메뉴</code> 이동 탭)</h4>
-      <div class="table-wrap searchable">
-        <table>
-          <thead><tr><th>메뉴 항목</th><th>명령어</th><th>상세 작동 방식 · 제한 · 핵심 혜택</th></tr></thead>
-          <tbody>
-            <tr class="searchable"><td><strong>🏠 집마커 관리</strong></td><td><code>/집마커</code> <code>/벌금납부</code></td><td>집마커 블록 설치 시 집 영역 설정 · 외부 로그아웃 시 외박 벌금 발생(독립 혜택 시 면제 + 귀환 쿨타임 삭제) · <code>/집마커 trust</code> 신뢰 공유</td></tr>
-            <tr class="searchable"><td><strong>🚀 TPA · ⚡ 랜덤티피 · 🧭 바이옴</strong></td><td><code>/tpa</code> <code>/랜덤티피</code> <code>/바이옴</code></td><td>온라인 플레이어 원클릭 이동 요청 · 오버월드 안전 미개척지 RTP(2회 클릭 확인) · 18종 희귀 바이옴 방향 탐지 나침반 (피격 3초 제한)</td></tr>
-            <tr class="searchable"><td><strong>📬 우체통 &amp; 택배</strong></td><td><code>/우체통</code> <code>/택배</code></td><td>통(Barrel)을 우체통으로 등록 · 오프라인 유저에게도 아이템 발송 가능 · 인벤 가득 참 시 모든 서버 보상이 <code>[시스템]</code> 택배로 자동 보관!</td></tr>
-            <tr class="searchable"><td><strong>📍 좌표 · 📦 정리 · 🤠 머리위타기</strong></td><td><code>/좌표</code> <code>/정리</code> <code>/머리위타기</code></td><td>현재 좌표 전체 채팅 공유 + 클릭 시 액션바 추적 · 바라보는 상자/인벤 원클릭 정렬 · 다른 유저 머리 위 탑승(차단 토글 가능)</td></tr>
-            <tr class="searchable"><td><strong>🏡 하우징 가구 테마 버프</strong></td><td><code>/집버프</code></td><td>반경 8블럭 내 설비 자동 감지: 대장간(모루+용광로 → 성급함II/저항) · 도서관(책장+마법부여대 → EXP+20%) · 온천(모닥불+물 → 재생II) · 식당(훈연기+통) · 성소(신호기/촛불 → 행운II/힘)</td></tr>
-            <tr class="searchable"><td><strong>🗺 야생 탐험 도감 &amp; 웨이포인트</strong></td><td><code>/탐험</code></td><td>18종 희귀 바이옴 최초 발견 시 다이아 보상 + 발견한 바이옴으로 언제든 웨이포인트 워프(쿨타임 3분)</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <p class="muted" style="margin-top:0;">각 카테고리를 클릭해 펼치면 <code>/메뉴</code>에 등록된 모든 시스템의 정확한 수치·가격·쿨타임·작동 방식을 확인할 수 있습니다. (좌측 검색창 입력 시 일치 항목 자동 펼침)</p>
 
-      <h4 class="sub-heading">🛒 B. 통합 상점가 &amp; 생활 대격변 (<code>/메뉴</code> 상점 탭)</h4>
-      <div class="table-wrap searchable">
-        <table>
-          <thead><tr><th>메뉴 항목</th><th>명령어</th><th>상세 작동 방식 · 시세 · 핵심 혜택</th></tr></thead>
-          <tbody>
-            <tr class="searchable"><td><strong>⛏ 광물 블록 판매소</strong></td><td><code>/광물</code></td><td>석탄/구리 4💎 · 자수정 3💎 · 철 12💎 · 청금석/레드스톤 14💎 · 금 22💎 · 에메랄드 35💎 · 네더라이트 300💎 · 30콤보 80% 피버(3배) · 지오드 감정(신화 350💎)</td></tr>
-            <tr class="searchable"><td><strong>🌲 벌목 원목 · 특산물 판매소</strong></td><td><code>/벌목</code></td><td>원목 11종 64개=128💎 통일 · 특산물 5종(12~35💎) · Shift+도끼 최대 48블럭 일괄 벌목 &amp; 묘목 자동 재식재 · 고대 호박 감정(신화 350💎)</td></tr>
-            <tr class="searchable"><td><strong>🌾 농사 판매소 &amp; 황금 비료</strong></td><td><code>/농사</code></td><td>전설 특산물 6종(황금 밀 6💎 ~ 전설 왕호박 16💎) · 압축 농작물(2~4💎) · 황금 비료 구매로 즉시 성장 + 특산물 확률 대폭 증가</td></tr>
-            <tr class="searchable"><td><strong>🎣 낚시 100어종 · 🍖 식량 · 🍻 술집</strong></td><td><code>/낚시</code> <code>/식량</code> <code>/술집</code></td><td>100어종 현실 길이 반영 대어 판매(전설 기본 45💎 × 0.5~1.5배) · 커스텀 특식 5종 · 야생 술집 특제 주류 5종 양조 &amp; 특수 버프</td></tr>
-            <tr class="searchable"><td><strong>🎪 특수 장난감 · 🌑 밤의 암시장</strong></td><td><code>/장난감</code> <code>/암시장</code></td><td>그래플링 훅(8,000💎) · 슬라임 부스터(30,000💎) · 시간 역행 모래시계(5,000💎, 10초 전 복귀) · 밤 확률 개장 암시장(희귀 16종 중 10종, 시세 3~10배, 재고 4~5개)</td></tr>
-            <tr class="searchable"><td><strong>🧭 고대 유물 발굴 &amp; 감정소</strong></td><td><code>/발굴</code></td><td>자연 모래·자갈·진흙·수상한 모래 채굴 시 8종 고대 화석·유물 발굴 · GUI 일괄 감정/판매 · 전종 도감 완성 시 보너스 +500💎</td></tr>
-            <tr class="searchable"><td><strong>🤖 자동 일꾼 · 🐾 동행 펫 · 🧪 도핑</strong></td><td><code>/일꾼</code> <code>/펫</code> <code>/도핑</code></td><td>오프라인 자동 생산 일꾼 4종(광부·나무꾼·농부·어부, Lv.1~10, 연료 최대 72h) · 펫 6종 Lv.50 &amp; 5★ 진화(패시브 2~4배, 아기 여우 자석) · 30분 전투5종/생활5종 도핑 제작(유저 거래 가능)</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <details open class="card searchable" style="margin-bottom:14px;">
+        <summary style="cursor:pointer; font-size:16px; font-weight:700; color:var(--gold);">🏠 A. 이동 · 하우징 · 야생 편의 (9개 시스템 상세)</summary>
+        <div class="table-wrap" style="margin-top:12px;">
+          <table>
+            <thead><tr><th style="width:190px;">시스템</th><th style="width:130px;">명령어</th><th>상세 규칙 · 수치 · 쿨타임 · 활용 팁</th></tr></thead>
+            <tbody>
+              <tr class="searchable"><td><strong>🏠 집마커 &amp; 외박 벌금</strong></td><td><code>/집마커</code><br><code>/벌금납부</code></td><td>집마커 블록을 설치하면 개인 집 영역이 등록됩니다. 집 밖에서 로그아웃하면 외박 벌금이 누적되며, <code>/집마커 tp</code>로 긴급 귀환(피격 후 3초 차단), <code>/집마커 trust &lt;닉네임&gt;</code>으로 친구 신뢰 공유가 가능합니다. 후원 <strong>🏡 독립(14,000원)</strong> 적용 시 외박 벌금 영구 면제 + 귀환 쿨타임 영구 삭제!</td></tr>
+              <tr class="searchable"><td><strong>🚀 TPA 텔레포트</strong></td><td><code>/tpa</code> <code>/tpahere</code><br><code>/tpaccept</code> <code>/tpatoggle</code></td><td>다른 플레이어에게 이동 요청(<code>/tpa</code>) 또는 호출(<code>/tpahere</code>)을 보냅니다. 월드 간 이동을 완벽 지원하며, 피격 중/피격 후 3초간은 이동이 차단됩니다. <code>/메뉴</code>에서 온라인 유저 원클릭 선택 가능.</td></tr>
+              <tr class="searchable"><td><strong>⚡ 랜덤티피 &amp; 바이옴 탐지</strong></td><td><code>/랜덤티피</code><br><code>/바이옴</code></td><td>오버월드 안전 미개척지로 즉시 랜덤 이동(오클릭 방지 2회 클릭 확인). <code>/바이옴</code> 나침반으로 정글·메사·버섯섬·벚꽃숲·창백한 정원 등 희귀 바이옴 방향을 탐지합니다.</td></tr>
+              <tr class="searchable"><td><strong>📬 우체통 &amp; <code>[시스템]</code> 택배</strong></td><td><code>/우체통</code><br><code>/택배 &lt;유저&gt;</code></td><td>통(Barrel)을 바라보고 <code>/우체통 등록</code> 시 개인 우체통 지정(타인 파괴·폭발·피스톤 보호). 오프라인 유저에게도 아이템 발송 가능(OP 무기는 발송 불가). <strong>인벤토리가 가득 찬 상태에서 받는 모든 서버 보상 및 강화/소켓/거래 UI 미회수 아이템은 <code>[시스템]</code> 택배로 자동 보관</strong>되며, <code>/우체통 수령</code> 시 칸이 부족하면 남은 택배를 바닥에 버리지 않고 안전하게 유지합니다.</td></tr>
+              <tr class="searchable"><td><strong>🏡 하우징 가구 테마 버프</strong></td><td><code>/집버프</code></td><td>내 위치 반경 <strong>8블럭</strong> 내 설치된 가구/설비 조합을 자동 감지해 상시 버프를 부여합니다:<br>• <strong>대장간</strong>(모루+용광로): 성급함 II · 저항 I &nbsp;|&nbsp; <strong>도서관</strong>(책장+마법부여대): 경험치 +20%<br>• <strong>온천</strong>(모닥불+물): 재생 II &nbsp;|&nbsp; <strong>식당</strong>(훈연기+통): 포화 회복 &nbsp;|&nbsp; <strong>성소</strong>(신호기/촛불): 행운 II · 힘 I</td></tr>
+              <tr class="searchable"><td><strong>🗺 야생 탐험 도감 &amp; 웨이포인트</strong></td><td><code>/탐험</code></td><td>오버월드·네더·엔드 <strong>18종 희귀 바이옴</strong>을 최초 방문할 때마다 발견 보상 다이아 지급! 발견 완료된 바이옴은 GUI에서 클릭 한 번으로 <strong>웨이포인트 워프</strong> 가능 (쿨타임 3분 · 피격 3초 제한).</td></tr>
+              <tr class="searchable"><td><strong>📦 자동정리 · 📍 좌표 · 🤠 머리위타기</strong></td><td><code>/정리</code> <code>/좌표</code><br><code>/머리위타기</code></td><td><code>/정리</code>: 바라보는 상자·통·셜커 또는 내 인벤토리(핫바 제외) 즉시 정렬(화로 보호). <code>/좌표 [메모]</code>: 현재 좌표 전체 채팅 공유 + 클릭 시 액션바 방향 추적. <code>/머리위타기 &lt;유저|차단&gt;</code>: 유저 머리 위에 탑승 또는 차단 토글.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
 
-      <h4 class="sub-heading">💰 C. 은행 · 주식 · 코인 · 카지노 · 경제 (<code>/메뉴</code> 경제 탭)</h4>
-      <div class="table-wrap searchable">
-        <table>
-          <thead><tr><th>메뉴 항목</th><th>명령어</th><th>상세 작동 방식 · 수수료 · 핵심 혜택</th></tr></thead>
-          <tbody>
-            <tr class="searchable"><td><strong>🏦 다이아 은행 &amp; 대출</strong></td><td><code>/은행</code></td><td>사망 시 100% 보호 안전 금고 · 서버 모든 상점/강화/경매/카지노/주식/코인 자동 출금 &amp; 초과분 자동 입금 · 기한부 대출 지원</td></tr>
-            <tr class="searchable"><td><strong>📈 야생 밈 주식시장 (11종목)</strong></td><td><code>/주식</code></td><td>서버 사건 연동 11종목(벌목 추가) · 2분 30초 갱신 · 1회 상한 +30% / 하한 -50% · 인당 종목당 최대 100주 · 10,000💎 돌파 시 30분 서킷브레이커(-22%~-40% 냉각) · 1시간 1.5% 배당</td></tr>
-            <tr class="searchable"><td><strong>🪙 실시간 코인 거래소 (BTC · ETH)</strong></td><td><code>/코인</code></td><td>업비트 실제 KRW 시세 API 30초 연동(CoinGecko 백업) · BTC 10,000원=1💎 / ETH 1,000원=1💎 · 0.01/0.1/1개 분할 매매(매도 1%) · GUI 9봉 차트 + 128×128 실시간 차트 지도 발급!</td></tr>
-            <tr class="searchable"><td><strong>🎰 카지노 9종 · ⚖ 경매장 · 📌 의뢰소</strong></td><td><code>/도박</code> <code>/경매</code> <code>/의뢰</code></td><td>9종 미니게임(1,000~50,000💎 베팅, 잭팟, PvP 대결) · 유저 아이템 입찰/즉시구매 경매장 · 유저 간 아이템 수집 알바 의뢰 게시판</td></tr>
-            <tr class="searchable"><td><strong>🐝 양봉 교배 농장 · 📦 대륙 무역</strong></td><td><code>/양봉</code> <code>/무역</code></td><td>일반→황금→다이아→네더→별빛 여왕벌 5단계 교배(오프라인 로열젤리 최대 +55💎/h) · 텔레포트 없이 600~2,000m 캐러밴 직접 운송 시 최대 440💎 차익!</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <details open class="card searchable" style="margin-bottom:14px;">
+        <summary style="cursor:pointer; font-size:16px; font-weight:700; color:var(--green);">🛒 B. 통합 상점가 &amp; 생활 대격변 (14개 시스템 상세)</summary>
+        <div class="table-wrap" style="margin-top:12px;">
+          <table>
+            <thead><tr><th style="width:190px;">시스템</th><th style="width:130px;">명령어</th><th>상세 시세 · 확률 · 특수 메커니즘</th></tr></thead>
+            <tbody>
+              <tr class="searchable"><td><strong>⛏ 광물 블록 판매소 &amp; 지오드</strong></td><td><code>/광물</code></td><td><strong>압축 블록 9종 판매가(1.0배)</strong>: 석탄 4💎 · 구리 4💎 · 자수정 3💎 · 철 12💎 · 청금석 14💎 · 레드스톤 14💎 · 금 22💎 · 에메랄드 35💎 · <strong>네더라이트 300💎</strong>.<br>• <strong>광질 피버</strong>: 30콤보마다 80% 확률로 45초 발동(드랍 3배 · 성급함 III) · <strong>지하 대광맥(5%)</strong>: 15~35💎 + 성급함 IV.<br>• <strong>고대 지오드</strong>(일반 5% / 피버 7.5%): 일반 45%(8~16💎) · 희귀 31%(20~36💎+철블록4) · 영웅 18%(45~75💎+잔해) · 전설 5%(100~160💎) · <strong>신화 1%(350💎+네더주괴3)</strong>.</td></tr>
+              <tr class="searchable"><td><strong>🌲 벌목 대격변 &amp; 고대 호박</strong></td><td><code>/벌목</code></td><td><strong>원목 11종 64개 = 128💎 통일</strong>(참나무~창백한 참나무·진홍/뒤틀린 자루).<br>• <strong>희귀 특산물 5종</strong>(자연 원목 3% / 피버 5%): 황금 수액 12💎 · 고대 송로버섯 14💎 · 천년 벚꽃 20💎 · 지옥불 흑단목 26💎 · <strong>세계수의 신목 35💎</strong>.<br>• <strong>Shift+도끼 일괄 벌목</strong>: 연결된 자연 원목 최대 48블럭 동시 채굴 + 해당 묘목 자동 재식재(섬손 도끼도 콤보/호박 정상 적용).<br>• <strong>고대 호박</strong>(5% / 피버 7.5%): 지오드와 동일 확률(신화 1% = 350💎+네더주괴3) · 돌발 숲 이벤트(5%): 황금 벌집(15~35💎) / 숲의 정령(행운II+신속II+15~28💎).</td></tr>
+              <tr class="searchable"><td><strong>🌾 농사 판매소 &amp; 황금 비료</strong></td><td><code>/농사</code></td><td><strong>전설 특산물 6종</strong>: 황금 밀 6💎 · 신비의 당근 6💎 · 황금 감자 6💎 · 거대 황금 수박 12💎 · <strong>전설의 왕호박 16💎</strong> · 심연의 네더 사마귀 10💎.<br>• <strong>압축 작물</strong>: 건초 더미·수박·호박 블록 각 2💎 · 네더 사마귀 블록 4💎. 상점에서 <strong>황금 비료</strong> 구매 시 즉시 완숙 + 특산물 확률 급증!</td></tr>
+              <tr class="searchable"><td><strong>🎣 낚시 100어종 &amp; 대회</strong></td><td><code>/낚시</code> <code>/낚시도감</code><br><code>/낚시대회</code></td><td>현실 생물 길이(cm)가 반영된 <strong>100어종</strong>! 일반 60%(1~2💎) · 희귀 27%(15💎) · 영웅 10%(30💎) · <strong>전설 3%(45💎)</strong>. 기준 길이 대비 <strong>0.5배 ~ 최대 1.5배(초대형 대어)</strong>로 판매가 변동! 100종 도감 완성 보상 + 정기 낚시 대회(1·2·3등 다이아 상금 1.0배).</td></tr>
+              <tr class="searchable"><td><strong>🧭 고대 유물 발굴 &amp; 감정소</strong></td><td><code>/발굴</code></td><td>야생 자연 생성 모래·자갈·진흙·수상한 모래 채굴 시 <strong>8종 고대 화석·유물</strong> 확률 발굴! (플레이어 설치 블록·섬손 파밍 차단). <code>/발굴</code> GUI에서 일괄 판매 가능, 8종 도감 최초 완성 시 <strong>+500💎</strong> 보너스.</td></tr>
+              <tr class="searchable"><td><strong>🍖 식량 · 🍻 술집 · 🎪 장난감 · 🌑 암시장</strong></td><td><code>/식량</code> <code>/술집</code><br><code>/장난감</code> <code>/암시장</code></td><td>• <strong>식량</strong>: 일반/황금 식량 + 커스텀 특식 5종(바비큐·꿀토스트·대어초밥·불닭·천상도시락).<br>• <strong>술집</strong>: 5종 특제 주류 양조·구매(전투/생활 버프 + 만취 주사 연출).<br>• <strong>장난감</strong>: 100면 주사위(5💎) · 무지개 폭죽(8💎) · <strong>시간 역행 모래시계(5,000💎, 10초 전 복귀+체력 절반 회복, 쿨 5분)</strong> · 그래플링 훅(8,000💎, 쿨 3초) · 슬라임 부스터(30,000💎, 쿨 6초).<br>• <strong>밤의 암시장</strong>: 밤마다 확률 개장 · 희귀 16종 풀 중 10종 진열(품목당 재고 4~5개 · 시세 3.0~10.0배 유동).</td></tr>
+              <tr class="searchable"><td><strong>🤖 자동화 일꾼 (미니언 4종)</strong></td><td><code>/일꾼</code></td><td>광부·나무꾼·농부·어부 4종 고용 및 <strong>Lv.1~Lv.10</strong> 업그레이드! <strong>접속 종료 중에도 타임스탬프 기반으로 자원·다이아 자동 생산</strong>. 연료: 석탄블록(+4시간) / 다이아 5개(+12시간, 최대 72시간 저장).</td></tr>
+              <tr class="searchable"><td><strong>🐾 동행 펫 6종 (Lv.50 &amp; 5★ 진화)</strong></td><td><code>/펫</code></td><td>사냥 자동 XP + 우클릭 먹이로 Lv.1~50 성장 &amp; 1★~5★ 진화! <strong>Lv.50 패시브 배율: 1★ 2.0배 · 2★ 2.5배 · 3★ 3.0배 · 4★ 3.5배 · 5★ 4.0배</strong>.<br>• 아기 여우(1,200💎 · <strong>아이템 자석!</strong>) · 고양이(2,000💎) · 꿀벌(2,500💎) · 드래곤(3,500💎) · 아기 위더(4,500💎 · 보스딜/방관) · <strong>창세의 별정령(8,000💎 · 올스탯)</strong>. 재접속 시 자동 유지.</td></tr>
+              <tr class="searchable"><td><strong>🧪 연금술 &amp; 고급 요리 도핑 (10종)</strong></td><td><code>/도핑</code></td><td><strong>30분 지속</strong> 버프 아이템 제작 (<strong>유저 간 거래 가능!</strong> · 전투 1종 + 생활 1종 동시 적용):<br>• <strong>전투 5종</strong>: 용혈 엘릭서(보스+15%) · 성광 비약(방관/치명) · 철벽 스테이크(최대체력+6/피감-8%) · 불사조 수프(흡혈+5%) · <strong>초월 만능 성찬(올스탯 종합)</strong>.<br>• <strong>생활 5종</strong>: 광부의 축복 · 세계수의 차 · 대어 회정식 · 풍년 만찬 · 지혜의 비약(경험치+35%).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
 
-      <h4 class="sub-heading">⚔️ D. 전투 · 장비 · 레이드 · 극장기 육성 (<code>/메뉴</code> 전투 탭)</h4>
-      <div class="table-wrap searchable">
-        <table>
-          <thead><tr><th>메뉴 항목</th><th>명령어</th><th>상세 작동 방식 · 제한 · 핵심 혜택</th></tr></thead>
-          <tbody>
-            <tr class="searchable"><td><strong>⚔ 무기고 · 🔨 강화소</strong></td><td><code>/무기고</code> <code>/강화</code></td><td>무기 36종 · 3D 투구/천사 날개 방어구 9세트 · 도구 8종 · 커스텀 인챈트 100종 · +1~+10강(파괴 방지 주문서 64장 일괄 적재, 시도당 1장 차감)</td></tr>
-            <tr class="searchable"><td><strong>🗼 도전의 탑 · 🗺 파티 던전 · ⚔ 미니 던전</strong></td><td><code>/탑</code> <code>/던전</code> <code>/미니던전</code></td><td>탑 1~50층(일반2+하드코어2 동시입장) · 1~4인 파티 보스 던전 3단계 · 경험치작 50단계 미니 던전(4슬롯, 클리어 저장·재도전) — 전부 사망 시 장비 100% 보호!</td></tr>
-            <tr class="searchable"><td><strong>🐉 필드 보스 · ⚔ 결투 · 🎯 현상금</strong></td><td><code>/보스</code> <code>/결투</code> <code>/현상금</code></td><td>30분 주기 4등급(일반·에픽·전설·신화) 9종 보스 레이드 · 내구도 무소모 1:1 결투장 · 유저 현상금 시스템</td></tr>
-            <tr class="searchable"><td><strong>⚔ 숙련도 · 🔮 유물 · 💎 소켓 · 🔁 환생 · 📖 도감</strong></td><td><code>/스킬</code> <code>/유물</code> <code>/소켓</code> <code>/환생</code> <code>/도감</code></td><td>6분야 숙련도 Lv.90 · 6슬롯 유물(+15강/재감정) · 무기+방어구 4부위 5종 보석 소켓(3칸·Lv.10 합성) · 1~10환생(숙련도 리셋, 영구 50pt) · 36종 몬스터 도감 영구 스탯</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <details open class="card searchable" style="margin-bottom:14px;">
+        <summary style="cursor:pointer; font-size:16px; font-weight:700; color:var(--accent);">💰 C. 은행 · 주식 · 코인 · 카지노 · 경제 (8개 시스템 상세)</summary>
+        <div class="table-wrap" style="margin-top:12px;">
+          <table>
+            <thead><tr><th style="width:190px;">시스템</th><th style="width:130px;">명령어</th><th>상세 규칙 · 수수료 · 수익 메커니즘</th></tr></thead>
+            <tbody>
+              <tr class="searchable"><td><strong>🏦 다이아 은행 &amp; 대출</strong></td><td><code>/은행</code></td><td>사망 시 100% 보호되는 안전 예금 금고. 모든 상점·강화·경매·카지노·주식·코인 결제 시 인벤 부족분을 <strong>자동 출금</strong>하며, 초과 수익은 은행으로 <strong>자동 입금</strong>됩니다. 유동 대출 지원 + 채무 보유 중 자연사 시 <strong>0.1% 확률로 전액 탕감</strong>!</td></tr>
+              <tr class="searchable"><td><strong>📈 야생 밈 주식시장 (11종목)</strong></td><td><code>/주식</code></td><td><strong>11종목</strong>: 집마커 부동산 · 카지노 엔터 · 크리퍼 손해보험 · 광산 홀딩스 · 야생 식품 · 다이아 중앙은행 · 보스 레이드 길드 · 우주 자원 공사 · 와일드 무기고 · 황금 농장 조합 · <strong>🌲 세계수 목재 공사(벌목 연동)</strong>.<br>• <strong>2분 30초 갱신</strong> · 현실/야생 공시 62종 · 매도 수수료 5% · <strong>1시간마다 1.5% 현금 배당</strong>.<br>• <strong>안전장치</strong>: 1회 상한 <strong>+30%</strong> / 하한 <strong>-50%</strong> · 인당 종목별 최대 <strong>100주</strong> · 주가 <strong>10,000💎 돌파 시 30분 서킷브레이커</strong>(매매 정지 + 매 갱신 <strong>-22%~-40%</strong> 강제 하한 냉각).</td></tr>
+              <tr class="searchable"><td><strong>🪙 실시간 코인 거래소 (BTC · ETH)</strong></td><td><code>/코인</code></td><td><strong>업비트(Upbit) 공식 KRW API 30초 주기 실시간 연동</strong> (장애 시 CoinGecko 자동 백업).<br>• 환산 비율: <strong>BTC 10,000원 = 1💎</strong> (예: 6,500만 원 → 6,500💎) · <strong>ETH 1,000원 = 1💎</strong> (예: 200만 원 → 2,000💎).<br>• <strong>분할 매매</strong>: 0.01 / 0.1 / 1개 매수(수수료 0%), 0.01 / 0.1 / 전량 매도(수수료 <strong>1%</strong>). GUI 9봉 미니 차트 + <strong>128×128 픽셀 실시간 꺾은선 그래프 지도</strong>(벽 액자 전광판) 발급 지원!</td></tr>
+              <tr class="searchable"><td><strong>🎰 다이아몬드 카지노 (9종)</strong></td><td><code>/도박</code></td><td>블랙잭 · 바카라 · 용호 라이트닝 · 룰렛 · 슬롯머신 · 주사위 · 코인플립 · 하이로우 · 크래시 9종 (베팅 <strong>1,000 ~ 50,000💎</strong>). 서버 누적 잭팟 · 1:1 유저 PvP 도박 대결 · 수익 랭킹 지원.</td></tr>
+              <tr class="searchable"><td><strong>⚖ 경매장 · 📌 유저 의뢰소</strong></td><td><code>/경매</code> <code>/의뢰</code></td><td><code>/경매 등록 &lt;시작가&gt; [즉시구매가]</code>로 아이템 입찰/즉시구매 거래(OP 무기 등록 불가). <code>/의뢰</code>에서 원하는 아이템 수집 알바를 다이아 보상을 걸고 등록·완료 정산 가능.</td></tr>
+              <tr class="searchable"><td><strong>🐝 양봉 교배 · 📦 대륙 무역</strong></td><td><code>/양봉</code> <code>/무역</code></td><td>• <strong>양봉</strong>: 일반 → 황금 → 다이아 → 네더 → 별빛 여왕벌 5단계 교배, 접속 종료 중에도 로열젤리 자동 생산(최대 <strong>+55💎/시간</strong>).<br>• <strong>대륙 무역</strong>: 근거리(30💎/600m → 52💎) · 대륙(80💎/1,200m → 155💎) · 황실 실크로드(200💎/2,000m → <strong>440💎</strong>). 텔레포트/엔더진주/포탈 사용 시 즉시 취소(원금 50% 환급), 사망·접속종료 시 실패.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
 
-      <h4 class="sub-heading">🌍 E. 이벤트 · 랭킹 · 개인 설정 (<code>/메뉴</code> 이벤트 · 프로필 · 설정 탭)</h4>
-      <div class="table-wrap searchable">
-        <table>
-          <thead><tr><th>메뉴 항목</th><th>명령어</th><th>상세 작동 방식 · 주기 · 핵심 혜택</th></tr></thead>
-          <tbody>
-            <tr class="searchable"><td><strong>🏛 박물관 · ☄ 특수 기상 · 🎁 보급 · 🩸 블러드문</strong></td><td><code>/박물관</code> <code>/기상</code> <code>/보급</code> <code>/블러드문</code></td><td>40종 유물 협동 기증 영구 서버 버프 · 유성우/황금폭풍/산성비 등 9종 기상 · 필드 보급 상자 · 블러드 문 특수 야간 이벤트</td></tr>
-            <tr class="searchable"><td><strong>📋 미션 · 🔔 골든벨 · 🏁 미니게임 · 🏆 낚시대회</strong></td><td><code>/미션</code> <code>/골든벨</code> <code>/미니게임</code> <code>/낚시대회</code></td><td>일일 개인 + 주간 서버 협동 퀘스트 · 30분 서버 전체 버프 부스터 · 2시간 주기 OX 퀴즈 / TNT 런(스펙 무관) · 야생 낚시 대어 대회</td></tr>
-            <tr class="searchable"><td><strong>🌀 차원 균열 · ⚓ 유령 해적단 · 🌌 별자리 · 🩸 제단 · 👹 엘리트</strong></td><td><code>/균열</code> <code>/해적</code> <code>/별자리</code> <code>/제단</code> <code>/엘리트</code></td><td>1시간 주기 10분 개방 탈출 던전 · 75분 주기 해적 선장(발광/청크고정) · 주간 7종 별자리 밤 관측 · 10분 페널티 서약 경험치+120% · 야생 4% 변이 엘리트</td></tr>
-            <tr class="searchable"><td><strong>📊 스코어보드 · 🏟 DPS 허수아비 · 🏆 명예의 전당 · ⚙ 설정</strong></td><td><code>/스코어보드</code> <code>/허수아비</code> <code>/명예</code> <code>/이펙트</code></td><td>실시간 전투력 1위/가동시간/접속자 우측 패널(전투력 = 최대체력×10 + 숙련도×4 + 환생×250 + 유물×800 + (보석+펫)×600 + 도감×500) · 10초 DPS 측정 · 서버 최초 영구 박제 · 7종 알림 필터</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <details open class="card searchable" style="margin-bottom:14px;">
+        <summary style="cursor:pointer; font-size:16px; font-weight:700; color:var(--red);">⚔️ D. 전투 · 레이드 · 장비 · 극장기 육성 (12개 시스템 상세)</summary>
+        <div class="table-wrap" style="margin-top:12px;">
+          <table>
+            <thead><tr><th style="width:190px;">시스템</th><th style="width:130px;">명령어</th><th>상세 스펙 · 단계 · 성장 한도</th></tr></thead>
+            <tbody>
+              <tr class="searchable"><td><strong>⚔ 무기고 &amp; 커스텀 장비</strong></td><td><code>/무기고</code></td><td>커스텀 무기 <strong>36종</strong>(OP 8 · 신화 15 · 전설 12 · 밀치기 막대기 1), 커스텀 방어구 <strong>9세트</strong>(전용 3D 투구 + 초월 2세트 3D 천사 날개), 커스텀 도구 <strong>8종</strong>(신화 효율VII / 초월 효율IX+성급함II), 커스텀 인챈트 <strong>100종</strong>. OP 무기는 서버 3개·인당 1개 귀속이며 강화 파괴/소실 시 인당 제한 자동 해제!</td></tr>
+              <tr class="searchable"><td><strong>🔨 장비 강화소 (+1~+10강)</strong></td><td><code>/강화</code></td><td>1~4강 1💎 · 5~9강 5💎 · 10강 15💎 + 전용 강화석. 성공 확률 <code>+1강 99% ~ +10강 9%</code>. 7~10강 파괴 확률 존재하나 <strong>파괴 방지 주문서(32💎 · 최대 64장 일괄 적재 · 시도당 1장 차감)</strong>로 100% 방어(-1강 전환). 밀치기 막대기는 파괴 없이 +99강 가능!</td></tr>
+              <tr class="searchable"><td><strong>🐉 4등급 필드 보스 (9종)</strong></td><td><code>/보스</code></td><td><strong>30분 주기</strong> 오버월드 자동 출현(2명 이상). 일반(50%·3종) · 에픽(28%·2종) · 전설(15%·2종) · 신화(7%·2종). 상위 등급일수록 HP(최대 4,200)·방관 고정피해(갑옷 무손상)·보상 다이아(최대 6배)·신화 무기(최대 85%)·신화 방어구(최대 70%)·초월 방어구(3%) 대폭 상승!</td></tr>
+              <tr class="searchable"><td><strong>🗺 파티 던전 · ⚔ 미니 던전 · 🗼 탑</strong></td><td><code>/던전</code> <code>/미니던전</code><br><code>/탑</code></td><td>• <strong>파티 던전(1~4인)</strong>: 입문(철블록4)·숙련(네더주괴1)·종결(암흑/차원결정1) 3단계, OP 파티장 쿨 면제.<br>• <strong>미니 던전(Lv.1~50)</strong>: 경험치·전투 숙련도 파밍 특화(4슬롯 동시 입장, 클리어 최고 단계 영구 저장·자유 재도전, 외부 침입 3중 차단).<br>• <strong>도전의 탑(1~50층)</strong>: 일반(20💎, 2명) + 하드코어(64💎, 2명, 보상 2배) 동시 입장. 3종 모두 <strong>사망 시 아이템 100% 보호!</strong></td></tr>
+              <tr class="searchable"><td><strong>⚔ 6분야 숙련도 스킬 트리</strong></td><td><code>/스킬</code></td><td>광부·나무꾼·어부·농부·전사·보스헌터 6분야 각 <strong>Lv.1~Lv.90</strong> (종합 최대 Lv.540). 특성 노드당 Lv.30까지 점진 성장(GUI <strong>Shift+클릭 +5 일괄 투자</strong> 지원).</td></tr>
+              <tr class="searchable"><td><strong>🔮 유물/성좌 · 💎 보석 소켓</strong></td><td><code>/유물</code> <code>/소켓</code></td><td>• <strong>유물</strong>: 6슬롯 영구 장착(공격·방어·기동·생활·특수·핵심), 5등급(일반~신화), <code>+1~+15강</code> · 옵션 재감정 · 분해 다이아 환급.<br>• <strong>보석 소켓</strong>: <strong>주 손 무기 + 방어구 4부위 전체 적용!</strong> 최대 3소켓 개방(50/150/400💎), 5종 보석(루비 공% · 사파이어 쿨감 · 토파즈 흡혈 · 자수정 방관 · 에메랄드 최대체력) Lv.1~10 합성(장비 100% 안전).</td></tr>
+              <tr class="searchable"><td><strong>🔁 초월 환생 · 📖 몬스터 도감</strong></td><td><code>/환생</code> <code>/도감</code></td><td>• <strong>초월 환생(1~10단계)</strong>: 요구 종합 숙련도 <strong>Lv.100 ~ Lv.505</strong>(단계당 +45) + 다이아. 환생 시 <strong>6분야 숙련도 Lv.1 초기화</strong>(장비·영구 스탯 유지), 단계당 영구 포인트 +5pt(최대 50pt) &amp; <code>[✦ N환생]</code> 네임태그.<br>• <strong>몬스터 도감</strong>: 36종 3단계 마일스톤(몹별 +5/10/15% 추딜 + 글로벌 최대체력 +12 / 공 +15% / 행운 +15%).</td></tr>
+              <tr class="searchable"><td><strong>⚔ 1:1 결투장 · 🎯 현상금</strong></td><td><code>/결투</code> <code>/현상금</code></td><td>다이아 배팅 1:1 안전 PvP(3초 준비 고정 · 내구도 무소모 · 사망 시 인벤 100% 보호). 유저에게 다이아 현상금 등록/조회 가능.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <details open class="card searchable" style="margin-bottom:14px;">
+        <summary style="cursor:pointer; font-size:16px; font-weight:700; color:var(--pink);">🌍 E. 이벤트 · 모험 · 랭킹 · 개인 설정 (12개 시스템 상세)</summary>
+        <div class="table-wrap" style="margin-top:12px;">
+          <table>
+            <thead><tr><th style="width:190px;">시스템</th><th style="width:130px;">명령어</th><th>상세 주기 · 규칙 · 보상</th></tr></thead>
+            <tbody>
+              <tr class="searchable"><td><strong>🏛 협동 박물관 · ☄ 특수 기상 9종</strong></td><td><code>/박물관</code> <code>/기상</code></td><td>40종 희귀품 협동 기증 시 서버 전체 영구 버프 해금. 기상 9종: 유성우(잔해 10개 확정·감정 15💎×0.2~3배·1% 암흑에너지) · 산성비 · 황금폭풍(드랍 2배) · 태양풍 · 극한한파 · 뇌우 · 모래폭풍 · 저중력 달빛 · 화산재 폭풍.</td></tr>
+              <tr class="searchable"><td><strong>🌀 차원 균열 · ⚓ 유령 해적단</strong></td><td><code>/균열</code> <code>/해적</code></td><td>• <strong>차원 균열</strong>: 1시간 주기 10분 개방, 수호자 처치로 다이아 적립 후 <code>/균열 탈출</code>로 수령(사망 시 장비 보호 · 외부 침입 3중 차단).<br>• <strong>유령 해적단</strong>: 75분 주기 검은수염 선장(발광+청크 고정) 출현, 토벌 시 90~150💎 + 고급 유물 + 보석(기여자 +35💎).</td></tr>
+              <tr class="searchable"><td><strong>🌌 별자리 · 🩸 제단 · 👹 엘리트</strong></td><td><code>/별자리</code> <code>/제단</code><br><code>/엘리트</code></td><td>• <strong>별자리</strong>: 매주 7종 로테이션, 밤 관측 시 주간 패시브 축복.<br>• <strong>저주받은 제단</strong>: 10분간 체력(-20~40%)·피해(+0~35%) 페널티 서약 → 경험치 <strong>+50~120%</strong> &amp; 자연 몹 추가 다이아!<br>• <strong>변이 엘리트</strong>: 야생 자연 스폰 <strong>4%</strong> 확률(거대화·흡혈·분열·화염폭발·황금), 처치 시 다이아 + 유물(25%) + 보석(40%).</td></tr>
+              <tr class="searchable"><td><strong>🏁 미니게임 · 📋 미션 · 🔔 골든벨 · 🎁 보급</strong></td><td><code>/미니게임</code> <code>/미션</code><br><code>/골든벨</code> <code>/보급</code></td><td>2시간 주기 장비 무관 미니게임(OX 퀴즈 80💎 / TNT 런 100💎+유물 · 3중 침입 차단) · 일일/주간 협동 미션(1.0배 정상화) · 30분 전체 버프 골든벨 · 야생 보급 상자 · 돌발 황금 고블린 &amp; 채팅 퀴즈.</td></tr>
+              <tr class="searchable"><td><strong>📊 스코어보드 · 🏟 DPS · 🏆 명예</strong></td><td><code>/스코어보드</code><br><code>/허수아비</code> <code>/명예</code></td><td>• <strong>실시간 스코어보드</strong>: 서버 전투력 1위(영구 저장)·가동시간·접속자·내 전투력·다이아 표시(<code>/스코어보드</code> ON/OFF, <code>/스코어보드 랭킹</code> TOP 10).<br>  전투력 공식: <code>최대체력×10 + 숙련도×4 + 환생×250 + 유물×800 + (보석+펫)×600 + 도감공%×500</code>.<br>• <strong>DPS 허수아비</strong>: 10초 무적 허수아비 딜량 측정 TOP 10 · <strong>명예의 전당</strong>: 서버 최초 업적 영구 박제.</td></tr>
+              <tr class="searchable"><td><strong>🤝 거래 · 🕊 비행 · 🌸 치장 · ⚙ 설정</strong></td><td><code>/거래</code> <code>/fly</code><br><code>/이펙트</code> <code>/메뉴</code></td><td>1:1 아이템+다이아 안전거래(초과 다이아 은행 자동입금) · 자유 비행권(10분 5천 / 30분 1.4만 / 1시간 2.8만 / <strong>영구제 7만</strong>) · 치장 이펙트 17종 · 개인 알림 필터 7종(Shift+F/카지노/강화/생활/날개/치장/무기소리).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
     </div>
 
     <!-- TAB 4: 9-MODULE PLUGIN ENCYCLOPEDIA -->
