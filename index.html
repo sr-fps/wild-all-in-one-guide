@@ -371,7 +371,7 @@
   <div class="nav-group">
     <div class="nav-group-title">핵심 안내</div>
     <a class="nav-link" href="#overview">🎮 초보자 빠른 시작 가이드</a>
-    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.8.6)</a>
+    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.8.9)</a>
     <a class="nav-link" href="#charts">🖼️ 최신 확률표 · 조합법 (14종)</a>
   </div>
 
@@ -402,7 +402,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v1.8.6 최신 패치 반영 · 2027-01-01 14:35</div>
+      <div class="version-pill">v1.8.9 최신 패치 반영 · 2027-01-01 20:05</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -442,14 +442,17 @@
   <!-- 0B. LATEST PATCH NOTES -->
   <section class="module-sec" id="patchnotes">
     <div class="sec-header">
-      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.8.6)</h3>
+      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.8.9)</h3>
       <span class="sec-sub">최근 서버에 적용된 모든 밸런스 개편 · 신규 기능 · 버그 수정 사항입니다</span>
     </div>
     <div class="card searchable" style="margin-bottom:14px; border-color:rgba(124,92,255,0.45); background:linear-gradient(135deg, rgba(124,92,255,0.10), rgba(56,189,248,0.06));">
-      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.8.6 · 리소스팩 v1.1.13)</h4>
+      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.8.9 · 리소스팩 v1.1.13)</h4>
       <ul>
-        <li><strong>[v1.8.6 · 리소스팩 v1.1.13] 주식 1회 상한가 +30% 제한 &amp; 10만💎 과열 서킷브레이커 도입 · 낫 2종 방향 최종 보정</strong>:
-          야생 증권 거래소(<code>/주식</code>)의 파밍·수급 1회 상승 상한가를 <strong>최대 +30%</strong>로 제한하고(하한가 -50% 유지), 종목 주가가 <strong>100,000💎 이상</strong> 돌파 시 <strong>30분간 서킷브레이커(매수·매도 거래정지 + 매 갱신 강제 하한 냉각)</strong>가 자동 발동되도록 추가했습니다! (OP: <code>/주식 서킷해제</code>)
+        <li><strong>[v1.8.8 ~ v1.8.9] 전역 커스텀 아이템 오조합·오설치 보호 가드 도입 &amp; 주식 서킷브레이커 10,000💎 기준 적용</strong>:
+          유물·보석·발굴품·강화석·주문서·도핑·특산물·지오드·호박·대어·OP 재료 등 <strong>서버 내 모든 특수 아이템(29종)</strong>이 일반 작업대 조합·설치·화로 제련·연료·주민 거래·퇴비통·동물 먹이로 실수 소모되지 않도록 전역 보호 가드를 적용했습니다. (집마커 설치 및 OP 전용 조합법은 정상 허용)
+          또한 주식 서킷브레이커 발동 기준을 <strong>10,000💎 이상</strong>으로 하향 조정했습니다.</li>
+        <li><strong>[v1.8.6 · 리소스팩 v1.1.13] 주식 1회 상한가 +30% 제한 &amp; 과열 서킷브레이커 도입 · 낫 2종 방향 최종 보정</strong>:
+          야생 증권 거래소(<code>/주식</code>)의 파밍·수급 1회 상승 상한가를 <strong>최대 +30%</strong>로 제한하고(하한가 -50% 유지), 종목 주가가 <strong>10,000💎 이상</strong> 돌파 시 <strong>30분간 서킷브레이커(매수·매도 거래정지 + 매 갱신 강제 하한 냉각)</strong>가 자동 발동되도록 추가했습니다!
           또한 리소스팩 <code>v1.1.13</code>에서 사신낫·대낫 2종의 칼날이 바깥쪽 정면(좌상단)을 향하도록 최종 보정했습니다.</li>
         <li><strong>[v1.8.4 ~ v1.8.5] 벌목 테마 주식(<code>🌲 세계수 목재 공사</code>) 추가 (총 11종목) &amp; 통합 상점가 · 전 보상 0.7배 제한 전면 해제(1.0배 정상화)</strong>:
           야생 증권 거래소(<code>/주식</code>)에 원목 벌목·고대 호박 채집량과 연동되는 신규 종목 <strong><code>🌲 세계수 목재 공사</code></strong>(전용 공시 포함, 총 11종목)를 추가했습니다!
