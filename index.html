@@ -413,7 +413,7 @@
   <div class="nav-group">
     <div class="nav-group-title">핵심 안내</div>
     <a class="nav-link" href="#overview">🎮 초보자 빠른 시작 가이드</a>
-    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v2.0.5)</a>
+    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v2.0.6)</a>
     <a class="nav-link" href="#charts">🖼️ 최신 확률표 · 조합법 (14종)</a>
   </div>
 
@@ -452,7 +452,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v2.0.5 최신 패치 반영 · 2027-01-02 23:42</div>
+      <div class="version-pill">v2.0.6 최신 패치 반영 · 2027-01-02 23:56</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -492,12 +492,16 @@
   <!-- 0B. LATEST PATCH NOTES -->
   <section class="module-sec" id="patchnotes">
     <div class="sec-header">
-      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v2.0.5)</h3>
+      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v2.0.6)</h3>
       <span class="sec-sub">최근 서버에 적용된 모든 밸런스 개편 · 신규 기능 · 버그 수정 사항입니다</span>
     </div>
     <div class="card searchable" style="margin-bottom:14px; border-color:rgba(124,92,255,0.45); background:linear-gradient(135deg, rgba(124,92,255,0.10), rgba(56,189,248,0.06));">
-      <h4>✨ 최신 업데이트 (v1.7.0 ~ v2.0.5 · 리소스팩 v1.1.13)</h4>
+      <h4>✨ 최신 업데이트 (v1.7.0 ~ v2.0.6 · 리소스팩 v1.1.13)</h4>
       <ul>
+        <li><strong>[v2.0.6] 청크 보호 13종 우회 완벽 차단 · 카지노/생활/전투 보안 취약점 33건 전수 수정 대패치</strong>:
+          <strong>① 청크 보호 완벽 보강</strong>: 호퍼·호퍼카트 컨테이너 탈취, 액자·갑옷거치대 좌클릭/화살 파괴, 상자보트/상자카트/상자말 열기, 외부 물/용암 유입, 불 번짐/방화, 경계 디스펜서 발사, 엔드수정/보트/마인카트 설치, 위더/엔더맨/TNT 화살 훼손, 피스톤 헤드 직접 돌출, 구매 청크 내 집마커 설치를 모두 차단하고, 19개 이상 보유 청크 페이지네이션·비동기 로그 I/O·<code>/청크 신뢰해제</code> 크래시까지 해결했습니다.
+          <strong>② 복사·경제·보안 패치</strong>: 블러드문 몬스터 주운 아이템 무한 복사 원천 차단(바닐라 전리품 화이트리스트) · 행운광석 피스톤 우회 차단 · 액자 패스스루/<code>/정리</code>/<code>/우체통 등록</code> 청크 권한 연동 · 카지노 마인즈/하이로우 배당 상한(100만💎) 및 서버 프리즈 방지 · 바카라 1💎/솔로 섯다 무한 파밍 밸런스 수정 · 개인거래 부분 은행 입금 유실 방지 · 현상금 오버플로우 차단 · 우체통 오프라인 택배 보호 · TPA 월드이동/쿨타임 보정.
+          <strong>③ 전투 정상화</strong>: 커스텀 보스 대상 유물/펫/환생 보스 추가피해 100% 정상 적용 · 광역 무기 패시브 4종 재귀/중복 발동 차단 · 유물 <code>수호</code> v2 마이그레이션 클램핑 보정.</li>
         <li><strong>[v2.0.5] 청크 구매 · 내 땅 보호 · 외부 상호작용 제어 &amp; 상세 로그 시스템(<code>/청크</code>) 신설</strong>:
           <code>/메뉴</code> → 이동·하우징 카테고리에 <strong>🗺 청크 구매 · 내 땅 관리(<code>/청크</code>)</strong>를 추가했습니다!
           주변 9×5 청크를 색유리판 지도로 표시(🟩 내 청크 · 🟥 타인 소유 · ⬛ 구매 가능 <strong>300💎</strong> · 🟧 집마커 설치 청크 구매 불가)하며, <strong>2회 클릭</strong>으로 안전하게 구매할 수 있습니다.
