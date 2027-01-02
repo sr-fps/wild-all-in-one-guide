@@ -413,7 +413,7 @@
   <div class="nav-group">
     <div class="nav-group-title">핵심 안내</div>
     <a class="nav-link" href="#overview">🎮 초보자 빠른 시작 가이드</a>
-    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.9.8)</a>
+    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v1.9.9)</a>
     <a class="nav-link" href="#charts">🖼️ 최신 확률표 · 조합법 (14종)</a>
   </div>
 
@@ -452,7 +452,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v1.9.8 최신 패치 반영 · 2027-01-02 18:03</div>
+      <div class="version-pill">v1.9.9 최신 패치 반영 · 2027-01-02 18:18</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -492,12 +492,15 @@
   <!-- 0B. LATEST PATCH NOTES -->
   <section class="module-sec" id="patchnotes">
     <div class="sec-header">
-      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.9.8)</h3>
+      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v1.9.9)</h3>
       <span class="sec-sub">최근 서버에 적용된 모든 밸런스 개편 · 신규 기능 · 버그 수정 사항입니다</span>
     </div>
     <div class="card searchable" style="margin-bottom:14px; border-color:rgba(124,92,255,0.45); background:linear-gradient(135deg, rgba(124,92,255,0.10), rgba(56,189,248,0.06));">
-      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.9.8 · 리소스팩 v1.1.13)</h4>
+      <h4>✨ 최신 업데이트 (v1.7.0 ~ v1.9.9 · 리소스팩 v1.1.13)</h4>
       <ul>
+        <li><strong>[v1.9.9] 유물(아티팩트) 별도 실전 상한 제거 · 최대 상한 100% 통일 &amp; 기존 유물 자동 동기화</strong>:
+          유물 슬롯별로 걸려 있던 별도 실전 상한(피감 25% · 이속 25% · 치명 30% · 코어 체력 +12 HP)을 전면 제거하고 <strong>전 슬롯 최대 상한 100%</strong>로 통일했습니다.
+          또한 이미 배포·장착된 기존 유물도 접속 시·<code>/유물</code> 창 오픈 시·손에 들 때 최신 수치 및 로어로 <strong>자동 동기화</strong>됩니다.</li>
         <li><strong>[v1.9.8] 전체 코드베이스 버그 33건 전수 수정 및 초안정화 대패치</strong>:
           <strong>① 복사·소실·악용 차단</strong>: 유리/벽돌 자동제련+텔레키네시스 무한 복사 차단 · 강화소 은행 결제 실패 무료 강화 및 파괴확률 0% 구간(+1~+6강/막대기) 파괴 방지 주문서 오소모 수정 · 꾸러미(Bundle)/우체통을 통한 OP 무기 우회 차단 · 코인 거래소 반올림 차익 악용 차단 및 차트 지도 공용화 · 광물/벌목/OP 조합 커스텀 아이템 오소모 차단 · 양조기 연료/모닥불 조리 차단 및 동물 탑승/상호작용 오차단 해결 · 장난감/암시장 부분 차감 환불 보강.
           <strong>② 전투·보스·던전 정상화</strong>: <code>/결투</code> 인페르노 4세트 상호 반사 무한재귀 크래시 및 반사/광역 무기패시브 오발동 차단 · <strong>신규 5대 방어구 4세트 효과</strong>(그림자 15% 회피 · 폭풍 낙뢰 반격 · 맹독 독 반격 · 서리 광역 빙결 · 영원 낙하 면역) 전면 적용 · 커스텀 활/쇠뇌 방관 2중 적용 수정 · 저속 낙하 부츠 0.1초 즉시 반응 · 에픽/전설/신화 필드 보스 2타 고정피해 정상화 · 던전/균열 피글린 브루트 좀비화 방지 및 미니던전 낮 화염 차단 · 해적단 선장 처치 시 잔여 선원 정리 · 출혈 메모리 누수 수정.
@@ -1571,22 +1574,22 @@
         </table>
       </div>
 
-      <h4 class="sub-heading">🔮 5. 성좌 · 유물 (<code>/유물</code>) 등급별 재감정 범위 &amp; +15강 최종 상한선 표</h4>
-      <p class="muted" style="margin:0 0 8px;">재감정 <strong>30💎/회</strong> (강화 단계 유지 · 기본 수치 재추첨) · 강화 <strong>100% 성공 / 파괴 없음</strong> (<code>20 + 강화×15💎</code> · 최대 <strong>+15강 = 기본치 × 2.20배</strong>) · 등급 확률: 일반(50%/고급10%) · 희귀(28%/25%) · 영웅(14%/35%) · 전설(6%/22%) · 초월(2%/8%)</p>
+      <h4 class="sub-heading">🔮 5. 성좌 · 유물 (<code>/유물</code>) 등급별 재감정 범위 &amp; +15강 최대치 (전 슬롯 상한 100% 통일)</h4>
+      <p class="muted" style="margin:0 0 8px;">재감정 <strong>30💎/회</strong> (강화 단계 유지 · 기본 수치 재추첨) · 강화 <strong>100% 성공 / 파괴 없음</strong> (<code>20 + 강화×15💎</code> · 최대 <strong>+15강 = 기본치 × 2.20배</strong>) · <strong>별도 실전 상한 없음 (전 슬롯 최대 100% 상한 통일 · 기존 유물 자동 동기화)</strong> · 등급 확률: 일반(50%/고급10%) · 희귀(28%/25%) · 영웅(14%/35%) · 전설(6%/22%) · 초월(2%/8%)</p>
       <div class="table-wrap searchable">
         <table>
           <thead>
             <tr>
-              <th>유물 슬롯 (효과)</th><th>일반 (×1.00)</th><th>희귀 (×1.35)</th><th>영웅 (×1.75)</th><th>전설 (×2.25)</th><th>초월 (×2.90)</th><th>초월 +15강 최대치 (실전 상한)</th>
+              <th>유물 슬롯 (효과)</th><th>일반 (×1.00)</th><th>희귀 (×1.35)</th><th>영웅 (×1.75)</th><th>전설 (×2.25)</th><th>초월 (×2.90)</th><th>초월 +15강 최대치 (전액 적용 · 상한 100%)</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="searchable"><td><strong>⚔ 공격의 성좌</strong><br><small>공격력 % 증가</small></td><td>1.5 ~ 6.0%</td><td>2.0 ~ 8.1%</td><td>2.6 ~ 10.5%</td><td>3.4 ~ 13.5%</td><td><strong style="color:var(--red)">4.4 ~ 17.4%</strong></td><td><strong>+38.3%</strong> <small>(상한 제한 없음)</small></td></tr>
-            <tr class="searchable"><td><strong>🛡 수호의 성좌</strong><br><small>받는 피해 감소 %</small></td><td>1.0 ~ 4.5%</td><td>1.4 ~ 6.1%</td><td>1.8 ~ 7.9%</td><td>2.3 ~ 10.1%</td><td><strong style="color:var(--red)">2.9 ~ 13.1%</strong></td><td>이론 +28.8% → <strong style="color:var(--gold)">실전 상한 25.0%</strong></td></tr>
-            <tr class="searchable"><td><strong>⛏ 풍요의 성좌</strong><br><small>생활 드랍/수익 %</small></td><td>1.5 ~ 6.0%</td><td>2.0 ~ 8.1%</td><td>2.6 ~ 10.5%</td><td>3.4 ~ 13.5%</td><td><strong style="color:var(--red)">4.4 ~ 17.4%</strong></td><td><strong>+38.3%</strong> <small>(상한 제한 없음)</small></td></tr>
-            <tr class="searchable"><td><strong>💨 질풍의 성좌</strong><br><small>이동 속도 % 증가</small></td><td>1.0 ~ 4.0%</td><td>1.4 ~ 5.4%</td><td>1.8 ~ 7.0%</td><td>2.3 ~ 9.0%</td><td><strong style="color:var(--red)">2.9 ~ 11.6%</strong></td><td>이론 +25.5% → <strong style="color:var(--gold)">실전 상한 25.0%</strong></td></tr>
-            <tr class="searchable"><td><strong>✦ 치명의 성좌</strong><br><small>치명타 확률 %</small></td><td>1.0 ~ 4.5%</td><td>1.4 ~ 6.1%</td><td>1.8 ~ 7.9%</td><td>2.3 ~ 10.1%</td><td><strong style="color:var(--red)">2.9 ~ 13.1%</strong></td><td><strong>+28.8%</strong> <small>(실전 상한 30.0% · 전액 적용)</small></td></tr>
-            <tr class="searchable"><td><strong>👑 패왕의 코어</strong><br><small>보스 피해 % &amp; 최대체력</small></td><td>2.0 ~ 7.5%</td><td>2.7 ~ 10.1%</td><td>3.5 ~ 13.1%</td><td>4.5 ~ 16.9%</td><td><strong style="color:var(--red)">5.8 ~ 21.8%</strong></td><td>보스 <strong>+48.0%</strong> · 체력 <strong style="color:var(--gold)">최대 +12.0 HP(♥×6)</strong></td></tr>
+            <tr class="searchable"><td><strong>⚔ 공격의 성좌</strong><br><small>공격력 % 증가</small></td><td>1.5 ~ 6.0%</td><td>2.0 ~ 8.1%</td><td>2.6 ~ 10.5%</td><td>3.4 ~ 13.5%</td><td><strong style="color:var(--red)">4.4 ~ 17.4%</strong></td><td><strong>+38.3%</strong> <small>(최대 상한 100%)</small></td></tr>
+            <tr class="searchable"><td><strong>🛡 수호의 성좌</strong><br><small>받는 피해 감소 %</small></td><td>1.0 ~ 4.5%</td><td>1.4 ~ 6.1%</td><td>1.8 ~ 7.9%</td><td>2.3 ~ 10.1%</td><td><strong style="color:var(--red)">2.9 ~ 13.1%</strong></td><td><strong>+28.8%</strong> <small>(최대 상한 100%)</small></td></tr>
+            <tr class="searchable"><td><strong>⛏ 풍요의 성좌</strong><br><small>생활 드랍/수익 %</small></td><td>1.5 ~ 6.0%</td><td>2.0 ~ 8.1%</td><td>2.6 ~ 10.5%</td><td>3.4 ~ 13.5%</td><td><strong style="color:var(--red)">4.4 ~ 17.4%</strong></td><td><strong>+38.3%</strong> <small>(최대 상한 100%)</small></td></tr>
+            <tr class="searchable"><td><strong>💨 질풍의 성좌</strong><br><small>이동 속도 % 증가</small></td><td>1.0 ~ 4.0%</td><td>1.4 ~ 5.4%</td><td>1.8 ~ 7.0%</td><td>2.3 ~ 9.0%</td><td><strong style="color:var(--red)">2.9 ~ 11.6%</strong></td><td><strong>+25.5%</strong> <small>(최대 상한 100%)</small></td></tr>
+            <tr class="searchable"><td><strong>✦ 치명의 성좌</strong><br><small>치명타 확률 %</small></td><td>1.0 ~ 4.5%</td><td>1.4 ~ 6.1%</td><td>1.8 ~ 7.9%</td><td>2.3 ~ 10.1%</td><td><strong style="color:var(--red)">2.9 ~ 13.1%</strong></td><td><strong>+28.8%</strong> <small>(최대 상한 100%)</small></td></tr>
+            <tr class="searchable"><td><strong>👑 패왕의 코어</strong><br><small>보스 피해 % &amp; 최대체력</small></td><td>2.0 ~ 7.5%</td><td>2.7 ~ 10.1%</td><td>3.5 ~ 13.1%</td><td>4.5 ~ 16.9%</td><td><strong style="color:var(--red)">5.8 ~ 21.8%</strong></td><td>보스 <strong>+48.0%</strong> · 체력 <strong>효과×0.25 (+12.0 HP)</strong> <small>(최대 상한 100)</small></td></tr>
           </tbody>
         </table>
       </div>
@@ -1662,7 +1665,7 @@
               <tr class="searchable"><td><strong>🐉 4등급 필드 보스 (9종)</strong></td><td><code>/보스</code></td><td><strong>30분 주기</strong> 오버월드 자동 출현(2명 이상 · <strong>가상 HP 엔진으로 최대 4,200 HP 100% 구현</strong>). 일반(50%·3종) · 에픽(28%·2종) · 전설(15%·2종) · 신화(7%·2종). 상위 등급일수록 HP·2타 방관 고정피해(갑옷 무손상)·보상 다이아(최대 6배)·신화 무기(최대 85%)·신화 방어구(최대 70%)·초월 방어구(3%) 대폭 상승!</td></tr>
               <tr class="searchable"><td><strong>🗺 파티 던전 · ⚔ 미니 던전 · 🗼 탑</strong></td><td><code>/던전</code> <code>/미니던전</code><br><code>/탑</code></td><td>• <strong>파티 던전(1~4인)</strong>: 입문(철블록4)·숙련(네더주괴1)·종결(암흑/차원결정1) 3단계, OP 파티장 쿨 면제.<br>• <strong>미니 던전(Lv.1~50)</strong>: 경험치·전투 숙련도 파밍 특화(4슬롯 동시 입장, 클리어 최고 단계 영구 저장·자유 재도전, 외부 침입 3중 차단).<br>• <strong>도전의 탑(1~50층)</strong>: 일반(20💎, 2명) + 하드코어(64💎, 2명, 보상 2배) 동시 입장. 3종 모두 <strong>사망 시 아이템 100% 보호!</strong></td></tr>
               <tr class="searchable"><td><strong>⚔ 6분야 숙련도 스킬 트리</strong></td><td><code>/스킬</code></td><td>광부·나무꾼·어부·농부·전사·보스헌터 6분야 각 <strong>Lv.1~Lv.90</strong> (종합 최대 Lv.540). 특성 노드당 Lv.30까지 점진 성장(GUI <strong>Shift+클릭 +5 일괄 투자</strong> 지원).</td></tr>
-              <tr class="searchable"><td><strong>🔮 유물/성좌 · 💎 보석 소켓</strong></td><td><code>/유물</code> <code>/소켓</code></td><td>• <strong>유물</strong>: 6슬롯 영구 장착(공격·방어·풍요·질풍·치명·코어), 5등급(일반~초월 · 분해 5/12/25/45/80💎), <code>+1~+15강</code>(100% 성공 · 최종 ×2.20배) · 옵션 재감정(30💎). <strong>초월 +15강 최대치</strong>: 공격/풍요 <strong>+38.3%</strong> · 피감 <strong>25% 상한</strong> · 이속 <strong>25% 상한</strong> · 치명 <strong>+28.8%</strong>(상한 30%) · 코어 보스딜 <strong>+48.0% &amp; 최대체력 +12 HP 상한</strong> (상세 등급별 표는 2번 마스터 확률표 탭 참조).<br>• <strong>보석 소켓</strong>: <strong>주 손 무기 + 방어구 4부위 전체 적용!</strong> 최대 3소켓 개방(50/150/400💎), 5종 보석(루비 공% · 사파이어 쿨감 · 토파즈 흡혈 · 자수정 방관 · 에메랄드 최대체력 · 장비 교체 시 실시간 즉시 동기화) Lv.1~10 합성(장비 100% 안전).</td></tr>
+              <tr class="searchable"><td><strong>🔮 유물/성좌 · 💎 보석 소켓</strong></td><td><code>/유물</code> <code>/소켓</code></td><td>• <strong>유물</strong>: 6슬롯 영구 장착(공격·방어·풍요·질풍·치명·코어), 5등급(일반~초월 · 분해 5/12/25/45/80💎), <code>+1~+15강</code>(100% 성공 · 최종 ×2.20배) · 옵션 재감정(30💎). <strong>별도 실전 상한 제거 · 전 슬롯 최대 상한 100% 통일(기존 유물 자동 동기화)</strong> — 초월 +15강 최대치: 공격/풍요 <strong>+38.3%</strong> · 피감 <strong>+28.8%</strong> · 이속 <strong>+25.5%</strong> · 치명 <strong>+28.8%</strong> · 코어 보스딜 <strong>+48.0% &amp; 체력 +12.0 HP</strong> (상세 표는 2번 마스터 확률표 탭 참조).<br>• <strong>보석 소켓</strong>: <strong>주 손 무기 + 방어구 4부위 전체 적용!</strong> 최대 3소켓 개방(50/150/400💎), 5종 보석(루비 공% · 사파이어 쿨감 · 토파즈 흡혈 · 자수정 방관 · 에메랄드 최대체력 · 장비 교체 시 실시간 즉시 동기화) Lv.1~10 합성(장비 100% 안전).</td></tr>
               <tr class="searchable"><td><strong>🔁 초월 환생 · 📖 몬스터 도감</strong></td><td><code>/환생</code> <code>/도감</code></td><td>• <strong>초월 환생(1~10단계)</strong>: 요구 종합 숙련도 <strong>Lv.100 ~ Lv.505</strong>(단계당 +45) + 다이아. 환생 시 <strong>6분야 숙련도 Lv.1 초기화</strong>(장비·영구 스탯 유지), 단계당 영구 포인트 +5pt(최대 50pt) &amp; <code>[✦ N환생]</code> 네임태그.<br>• <strong>몬스터 도감</strong>: 36종 3단계 마일스톤(몹별 +5/10/15% 추딜 + 글로벌 최대체력 +12 / 공 +15% / 행운 +15%).</td></tr>
               <tr class="searchable"><td><strong>⚔ 1:1 결투장 · 🎯 현상금</strong></td><td><code>/결투</code> <code>/현상금</code></td><td>다이아 배팅 1:1 안전 PvP(3초 준비 고정 · 내구도 무소모 · 사망 시 인벤 100% 보호). 유저에게 다이아 현상금 등록/조회 가능.</td></tr>
             </tbody>
