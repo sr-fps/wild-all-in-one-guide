@@ -413,7 +413,7 @@
   <div class="nav-group">
     <div class="nav-group-title">핵심 안내</div>
     <a class="nav-link" href="#overview">🎮 초보자 빠른 시작 가이드</a>
-    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v2.0.4)</a>
+    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v2.0.5)</a>
     <a class="nav-link" href="#charts">🖼️ 최신 확률표 · 조합법 (14종)</a>
   </div>
 
@@ -452,7 +452,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v2.0.4 최신 패치 반영 · 2027-01-02 20:18</div>
+      <div class="version-pill">v2.0.5 최신 패치 반영 · 2027-01-02 23:42</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -492,12 +492,16 @@
   <!-- 0B. LATEST PATCH NOTES -->
   <section class="module-sec" id="patchnotes">
     <div class="sec-header">
-      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v2.0.4)</h3>
+      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v2.0.5)</h3>
       <span class="sec-sub">최근 서버에 적용된 모든 밸런스 개편 · 신규 기능 · 버그 수정 사항입니다</span>
     </div>
     <div class="card searchable" style="margin-bottom:14px; border-color:rgba(124,92,255,0.45); background:linear-gradient(135deg, rgba(124,92,255,0.10), rgba(56,189,248,0.06));">
-      <h4>✨ 최신 업데이트 (v1.7.0 ~ v2.0.4 · 리소스팩 v1.1.13)</h4>
+      <h4>✨ 최신 업데이트 (v1.7.0 ~ v2.0.5 · 리소스팩 v1.1.13)</h4>
       <ul>
+        <li><strong>[v2.0.5] 청크 구매 · 내 땅 보호 · 외부 상호작용 제어 &amp; 상세 로그 시스템(<code>/청크</code>) 신설</strong>:
+          <code>/메뉴</code> → 이동·하우징 카테고리에 <strong>🗺 청크 구매 · 내 땅 관리(<code>/청크</code>)</strong>를 추가했습니다!
+          주변 9×5 청크를 색유리판 지도로 표시(🟩 내 청크 · 🟥 타인 소유 · ⬛ 구매 가능 <strong>300💎</strong> · 🟧 집마커 설치 청크 구매 불가)하며, <strong>2회 클릭</strong>으로 안전하게 구매할 수 있습니다.
+          구매 후 <strong>내 청크 관리</strong>에서 외부 플레이어의 <strong>블록 파괴·설치·상자·문·버튼/레버·발판·기타 상호작용</strong> 7종을 개별 ON/OFF 제어(전체 일괄 적용 및 친구 신뢰 지원)하고, 청크 내 모든 행동(상호작용/파괴/설치)을 인게임 <code>/청크 로그</code>와 영구 파일(<code>chunk-logs.log</code>)로 상세 기록합니다!</li>
         <li><strong>[v2.0.2 ~ v2.0.4] 1:1 개인거래(<code>/거래</code>) 대액 거래 버튼 개편 &amp; 전체 모듈 안정화</strong>:
           1:1 안전 거래(<code>/거래</code>)의 다이아 제안 버튼을 <strong><code>+10💎 · +64💎 · +5,000💎</code></strong>(우클릭 차감)으로 개편하고 천단위 쉼표 표기 및 오버플로우 방어를 적용했습니다.
           또한 유물 자동 마이그레이션 즉시 저장, 보스 소환수 잔류 정리 등 전반적인 서버 안정화 패치를 완료했습니다.</li>
@@ -1613,6 +1617,7 @@
               <tr class="searchable"><td><strong>⚡ 랜덤티피 &amp; 바이옴 탐지</strong></td><td><code>/랜덤티피</code><br><code>/바이옴</code></td><td>오버월드 안전 미개척지로 즉시 랜덤 이동(오클릭 방지 2회 클릭 확인). <code>/바이옴</code> 나침반으로 정글·메사·버섯섬·벚꽃숲·창백한 정원 등 희귀 바이옴 방향을 탐지합니다.</td></tr>
               <tr class="searchable"><td><strong>📬 우체통 &amp; <code>[시스템]</code> 택배</strong></td><td><code>/우체통</code><br><code>/택배 &lt;유저&gt;</code></td><td>통(Barrel)을 바라보고 <code>/우체통 등록</code> 시 개인 우체통 지정(타인 파괴·폭발·피스톤 보호). 오프라인 유저에게도 아이템 발송 가능(OP 무기는 발송 불가). <strong>인벤토리가 가득 찬 상태에서 받는 모든 서버 보상 및 강화/소켓/거래 UI 미회수 아이템은 <code>[시스템]</code> 택배로 자동 보관</strong>되며, <code>/우체통 수령</code> 시 칸이 부족하면 남은 택배를 바닥에 버리지 않고 안전하게 유지합니다.</td></tr>
               <tr class="searchable"><td><strong>🏡 하우징 가구 테마 버프</strong></td><td><code>/집버프</code></td><td>내 위치 반경 <strong>8블럭</strong> 내 설치된 가구/설비 조합을 자동 감지해 상시 버프를 부여합니다:<br>• <strong>대장간</strong>(모루+용광로): 성급함 II · 저항 I &nbsp;|&nbsp; <strong>도서관</strong>(책장+마법부여대): 경험치 +20%<br>• <strong>온천</strong>(모닥불+물): 재생 II &nbsp;|&nbsp; <strong>식당</strong>(훈연기+통): 포화 회복 &nbsp;|&nbsp; <strong>성소</strong>(신호기/촛불): 행운 II · 힘 I</td></tr>
+              <tr class="searchable"><td><strong>🗺 청크 구매 · 내 땅 관리</strong></td><td><code>/청크</code><br><code>/청크 관리</code><br><code>/청크 로그</code></td><td>현재 좌표·청크 기준 주변 9×5 청크를 색유리판 지도로 표시(🟩 내 땅 · 🟥 타인 소유 · ⬛ 빈 청크 <strong>300💎</strong> · 🟧 집마커 설치 청크 구매 불가). <strong>2회 클릭</strong>으로 안전 구매(은행 자동 출금 · 포기 시 150💎 환급).<br>• <strong>내 청크 관리</strong>: 외부 플레이어의 <strong>파괴·설치·상자·문·버튼/레버·발판·기타 상호작용</strong> 7종 개별 ON/OFF 및 전체 청크 일괄 적용 + 친구 신뢰(<code>/청크 신뢰 &lt;닉네임&gt;</code>) · 폭발/외부 피스톤 보호.<br>• <strong>상세 로그</strong>: 구매 청크 내 모든 플레이어 행동(파괴/설치/상호작용)을 인게임 GUI(<code>/청크 로그</code>) 및 서버 <code>chunk-logs.log</code>에 영구 기록.</td></tr>
               <tr class="searchable"><td><strong>🗺 야생 탐험 도감 &amp; 웨이포인트</strong></td><td><code>/탐험</code></td><td>오버월드·네더·엔드 <strong>18종 희귀 바이옴</strong>을 최초 방문할 때마다 발견 보상 다이아 지급! 발견 완료된 바이옴은 GUI에서 클릭 한 번으로 <strong>웨이포인트 워프</strong> 가능 (쿨타임 3분 · 피격 3초 제한).</td></tr>
               <tr class="searchable"><td><strong>📦 자동정리 · 📍 좌표 · 🤠 머리위타기</strong></td><td><code>/정리</code> <code>/좌표</code><br><code>/머리위타기</code></td><td><code>/정리</code>: 바라보는 상자·통·셜커 또는 내 인벤토리(핫바 제외) 즉시 정렬(화로 보호). <code>/좌표 [메모]</code>: 현재 좌표 전체 채팅 공유 + 클릭 시 액션바 방향 추적. <code>/머리위타기 &lt;유저|차단&gt;</code>: 유저 머리 위에 탑승 또는 차단 토글.</td></tr>
             </tbody>
