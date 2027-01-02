@@ -413,7 +413,7 @@
   <div class="nav-group">
     <div class="nav-group-title">핵심 안내</div>
     <a class="nav-link" href="#overview">🎮 초보자 빠른 시작 가이드</a>
-    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v2.0.1)</a>
+    <a class="nav-link" href="#patchnotes">🆕 최신 패치 내역 (v2.0.4)</a>
     <a class="nav-link" href="#charts">🖼️ 최신 확률표 · 조합법 (14종)</a>
   </div>
 
@@ -452,7 +452,7 @@
         <h2>⚔️ 야생 서버 공식 가이드 &amp; 확률표 백과사전</h2>
         <p>우리 서버의 모든 컨텐츠, 커스텀 무기·방어구·도구·인챈트 스펙, 보스 드랍률, 강화·카지노·생활 최신 확률표와 명령어를 한눈에 확인할 수 있는 유저 전용 공식 백과사전입니다.</p>
       </div>
-      <div class="version-pill">v2.0.1 최신 패치 반영 · 2027-01-02 19:16</div>
+      <div class="version-pill">v2.0.4 최신 패치 반영 · 2027-01-02 20:18</div>
     </div>
     <div class="stats-grid">
       <div class="stat-box"><span class="num">36종</span><span class="lbl">커스텀 무기</span></div>
@@ -492,12 +492,15 @@
   <!-- 0B. LATEST PATCH NOTES -->
   <section class="module-sec" id="patchnotes">
     <div class="sec-header">
-      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v2.0.1)</h3>
+      <h3>🆕 최신 패치 내역 요약 (v1.7.0 ~ v2.0.4)</h3>
       <span class="sec-sub">최근 서버에 적용된 모든 밸런스 개편 · 신규 기능 · 버그 수정 사항입니다</span>
     </div>
     <div class="card searchable" style="margin-bottom:14px; border-color:rgba(124,92,255,0.45); background:linear-gradient(135deg, rgba(124,92,255,0.10), rgba(56,189,248,0.06));">
-      <h4>✨ 최신 업데이트 (v1.7.0 ~ v2.0.1 · 리소스팩 v1.1.13)</h4>
+      <h4>✨ 최신 업데이트 (v1.7.0 ~ v2.0.4 · 리소스팩 v1.1.13)</h4>
       <ul>
+        <li><strong>[v2.0.2 ~ v2.0.4] 1:1 개인거래(<code>/거래</code>) 대액 거래 버튼 개편 &amp; 전체 모듈 안정화</strong>:
+          1:1 안전 거래(<code>/거래</code>)의 다이아 제안 버튼을 <strong><code>+10💎 · +64💎 · +5,000💎</code></strong>(우클릭 차감)으로 개편하고 천단위 쉼표 표기 및 오버플로우 방어를 적용했습니다.
+          또한 유물 자동 마이그레이션 즉시 저장, 보스 소환수 잔류 정리 등 전반적인 서버 안정화 패치를 완료했습니다.</li>
         <li><strong>[v1.9.9 ~ v2.0.1] 유물(아티팩트) 5개 슬롯 최대 100% 대폭 상향 · 수호(피감) 25% 밸런스 고정 &amp; 기존 유물 자동 비율 승급 동기화</strong>:
           유물 5개 슬롯(공격·풍요·질풍·치명·코어)의 기본 재감정 범위를 <strong>초월 +15강 기준 최대 100.0%</strong>까지 도달하도록 대폭 상향하고(치명 합산 상한 <strong>100%</strong> · 코어 체력 최대 <strong>+25.0 HP</strong>), 밸런스를 위해 <strong>수호의 성좌(피해 감소)만 최대 25.0% 상한</strong>(전투 총 피감 65% 상한)으로 고정했습니다.
           또한 <strong>이미 배포·장착된 기존 유물은 접속/<code>/유물</code> 오픈/장착 시 기존 극옵 비율을 유지한 채 새 범위로 자동 동기화</strong>됩니다!</li>
@@ -1684,7 +1687,7 @@
               <tr class="searchable"><td><strong>🌌 별자리 · 🩸 제단 · 👹 엘리트</strong></td><td><code>/별자리</code> <code>/제단</code><br><code>/엘리트</code></td><td>• <strong>별자리</strong>: 매주 7종 로테이션, 밤 관측 시 주간 패시브 축복.<br>• <strong>저주받은 제단</strong>: 10분간 체력(-20~40%)·피해(+0~35%) 페널티 서약 → 경험치 <strong>+50~120%</strong> &amp; 자연 몹 추가 다이아!<br>• <strong>변이 엘리트</strong>: 야생 자연 스폰 <strong>4%</strong> 확률(거대화·흡혈·분열·화염폭발·황금), 처치 시 다이아 + 유물(25%) + 보석(40%).</td></tr>
               <tr class="searchable"><td><strong>🏁 미니게임 · 📋 미션 · 🔔 골든벨 · 🎁 보급</strong></td><td><code>/미니게임</code> <code>/미션</code><br><code>/골든벨</code> <code>/보급</code></td><td>2시간 주기 장비 무관 미니게임(OX 퀴즈 80💎 / TNT 런 100💎+유물 · 3중 침입 차단) · 일일/주간 협동 미션(1.0배 정상화) · 30분 전체 버프 골든벨 · 야생 보급 상자 · 돌발 황금 고블린 &amp; 채팅 퀴즈.</td></tr>
               <tr class="searchable"><td><strong>📊 스코어보드 · 🏟 DPS · 🏆 명예</strong></td><td><code>/스코어보드</code><br><code>/허수아비</code> <code>/명예</code></td><td>• <strong>실시간 스코어보드</strong>: 서버 전투력 1위(영구 저장)·가동시간·접속자·내 전투력·다이아 표시(<code>/스코어보드</code> ON/OFF, <code>/스코어보드 랭킹</code> TOP 10).<br>  전투력 공식: <code>최대체력×10 + 숙련도×4 + 환생×250 + 유물×800 + (보석+펫)×600 + 도감공%×500</code>.<br>• <strong>DPS 허수아비</strong>: 10초 무적 허수아비 딜량 측정 TOP 10 · <strong>명예의 전당</strong>: 서버 최초 업적 영구 박제.</td></tr>
-              <tr class="searchable"><td><strong>🤝 거래 · 🕊 비행 · 🌸 치장 · ⚙ 설정</strong></td><td><code>/거래</code> <code>/fly</code><br><code>/이펙트</code> <code>/메뉴</code></td><td>1:1 아이템+다이아 안전거래(초과 다이아 은행 자동입금) · 자유 비행권(10분 5천 / 30분 1.4만 / 1시간 2.8만 / <strong>영구제 7만</strong>) · 치장 이펙트 17종 · 개인 알림 필터 7종(Shift+F/카지노/강화/생활/날개/치장/무기소리).</td></tr>
+              <tr class="searchable"><td><strong>🤝 거래 · 🕊 비행 · 🌸 치장 · ⚙ 설정</strong></td><td><code>/거래</code> <code>/fly</code><br><code>/이펙트</code> <code>/메뉴</code></td><td>1:1 아이템+다이아 안전거래(<code>+10/+64/+5,000💎</code> 버튼 · 초과 다이아 은행 자동입금) · 자유 비행권(10분 5천 / 30분 1.4만 / 1시간 2.8만 / <strong>영구제 7만</strong>) · 치장 이펙트 17종 · 개인 알림 필터 7종(Shift+F/카지노/강화/생활/날개/치장/무기소리).</td></tr>
             </tbody>
           </table>
         </div>
